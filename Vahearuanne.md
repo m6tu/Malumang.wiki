@@ -50,10 +50,10 @@ grupitöös järgima hakkate, vt aluseks näiteks
 see:
 
 1. Eliminate Waste
-2. Build Quality In
+2. Build Quality In - kirjutame algusest peale puhast ning kvaliteetset koodi, et vigade tekkel suudaksid ka teised tiimiliikmed abistada. Nii saame vältida ebavajalikku ümberehitamist/kirjutamist.
 3. Create Knowledge
 4. Deliver Fast
-5. Respect People
+5. Respect People - teineteise austamine ja motiveerimine sujuvama tiimitöö kujunemiseks
 
 – http://www.allaboutagile.com/7-key-principles-of
 -lean-software-development-2/
