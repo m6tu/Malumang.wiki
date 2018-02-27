@@ -15,8 +15,11 @@ Tutvumine tehnoloogiatega + mängu baas.
 storydena
 
 Veebilehe külastaja näeb töötavat veebilehte, milles võimalik mängida mälumängu.
+
 Veebilehe külastaja saab mängu lõppedes uut mängu alustada.
+
 Veebilehe külastaja saab uut mängu alustada ka pooleli oleva mängu ajal.
+
 
 
 ● User storyd on jagatud taskideks
