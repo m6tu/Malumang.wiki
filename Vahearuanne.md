@@ -14,6 +14,11 @@ Tutvumine tehnoloogiatega + mängu baas.
 ● Esimene iteratsioon on välja kirjutatud user
 storydena
 
+Veebilehe külastaja näeb töötavat veebilehte, milles võimalik mängida mälumängu.
+Veebilehe külastaja saab mängu lõppedes uut mängu alustada.
+Veebilehe külastaja saab uut mängu alustada ka pooleli oleva mängu ajal.
+
+
 ● User storyd on jagatud taskideks
 
 ● Igal taskil on vastutaja, mahuhinnang ja tähtaeg
