@@ -1,6 +1,9 @@
-Welcome to the Mälumäng wiki!
-
-Vahearuanne sisaldab
+1. Iteratsioon:
+*  tutvumine tehnoloogiatega + mängu baas. 
+	Teeme valmis esialgse kasutajaliidese. 
+	Teeme valmis esialgse andmebaasi, kus hoiame pilte. 
+	Programmeerime valmis esialgse mänguloogika. 
+	Proovime kõiki kihte omavahel suhtlema saada.
 
 ● Esimene iteratsioon on välja kirjutatud user
 storydena
