@@ -20,6 +20,8 @@ Veebilehe külastaja saab mängu lõppedes uut mängu alustada.
 
 Veebilehe külastaja saab uut mängu alustada ka pooleli oleva mängu ajal.
 
+Veebilehe külastaja saab mängu alustades sisestada oma nime.
+
 
 
 ● User storyd on jagatud taskideks
