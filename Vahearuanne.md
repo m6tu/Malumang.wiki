@@ -1,5 +1,5 @@
 1. Iteratsioon:
-*  tutvumine tehnoloogiatega + mängu baas. 
+Tutvumine tehnoloogiatega + mängu baas. 
 
 	Teeme valmis esialgse kasutajaliidese. 
 
