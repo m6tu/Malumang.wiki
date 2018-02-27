@@ -14,13 +14,13 @@ Tutvumine tehnoloogiatega + mängu baas.
 ● Esimene iteratsioon on välja kirjutatud user
 storydena
 
-Veebilehe külastaja näeb töötavat veebilehte, milles võimalik mängida mälumängu.
+Veebilehe külastajana, soovin näha töötavat veebilehte, milles võimalik mängida mälumängu.
 
-Veebilehe külastaja saab mängu lõppedes uut mängu alustada.
+Veebilehe külastajana, soovin mängu lõppedes uut mängu alustada.
 
-Veebilehe külastaja saab uut mängu alustada ka pooleli oleva mängu ajal.
+Veebilehe külastajana, soovin uut mängu alustada ka pooleli oleva mängu ajal.
 
-Veebilehe külastaja saab mängu alustades sisestada oma nime.
+Veebilehe külastajana, soovin et mängu alustades saaksin sisestada oma nime.
 
 
 
