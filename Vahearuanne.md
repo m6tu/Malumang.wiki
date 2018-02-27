@@ -30,7 +30,9 @@ Veebilehe külastaja saab mängu alustades sisestada oma nime.
 
 ● Raport iga liikme tehtud tööde kohta alates aine
 algusest
+
 Artur:
+
 Kairi:
 
 Karl: Mängu esialgne funktsionaalsus, aurelia setup, videote vaatamine ained.ttu.ee lehel, projektiplaani koostamine
