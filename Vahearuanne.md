@@ -27,24 +27,34 @@ Veebilehe külastaja saab mängu alustades sisestada oma nime.
 ● User storyd on jagatud taskideks
 
 1. Task: Mängu esialgse funktsionaalsuse loomine
+
 Mahuhinnang: 4h
+
 Tähtaeg: 07.03.2018
+
 Vastutaja: Karl
 
+
 2. Task:
+
 Mahuhinnang: ?h
+
 Tähtaeg: 07.03.2018
+
 Vastutaja:
+
 
 3. Task: Ühendada andmebaasiga, et oleks võimalik andmebaasist saada kätte mälumängu pildi paarid.
+
 Mahuhinnang: ?h
+
 Tähtaeg: 07.03.2018
+
 Vastutaja:
 
 
 
-● Raport iga liikme tehtud tööde kohta alates aine
-algusest
+● Raport iga liikme tehtud tööde kohta alates aine algusest
 
 
 
