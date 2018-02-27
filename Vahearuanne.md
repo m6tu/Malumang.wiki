@@ -31,6 +31,8 @@ Veebilehe külastaja saab mängu alustades sisestada oma nime.
 ● Raport iga liikme tehtud tööde kohta alates aine
 algusest
 
+
+
 Artur:
 
 Kairi:
@@ -40,10 +42,18 @@ Karl: Mängu esialgne funktsionaalsus, aurelia setup, videote vaatamine ained.tt
 ● Lühike ülevaade projekti seisust ja tekkinud
 probleemidest, sh kas on valdkondi, kus vajate abi
 
+Hetkel probleem andmebaasi lisamisega.
+
 ● Leppige kokku ja sõnastage oma Wikisse
 vähemalt viis lean põhimõtet, mida oma
 grupitöös järgima hakkate, vt aluseks näiteks
 see:
+
+1. Eliminate Waste
+2. Build Quality In
+3. Create Knowledge
+4. Deliver Fast
+5. Respect People
 
 – http://www.allaboutagile.com/7-key-principles-of
 -lean-software-development-2/
