@@ -10,6 +10,7 @@
 	Proovime kõiki kihte omavahel suhtlema saada.
 
 
+
 ● Esimene iteratsioon on välja kirjutatud user
 storydena
 
