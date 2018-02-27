@@ -8,6 +8,7 @@ storydena
 ● User storyd on jagatud taskideks
 
 ● Igal taskil on vastutaja, mahuhinnang ja tähtaeg
+
 ● Raport iga liikme tehtud tööde kohta alates aine
 algusest
 
