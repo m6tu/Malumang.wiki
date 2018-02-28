@@ -68,7 +68,7 @@ Vastutaja: Kairi
 
 
 
-Artur:
+Artur: mängu esialgne kasutajaliides ja disain, videote vaatamine (aurelia setup)
 
 Kairi: Videode vaatamine, Aurelia install, Spring boot katsetamine.
 
