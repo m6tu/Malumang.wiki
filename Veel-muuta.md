@@ -10,14 +10,18 @@ Tegemata:
 
 5) New Game võiks alustada aktiivse raskusastmega ning teemaga mängu, hetkel alustab alati hard emoji mängu 
 
+Buggid:
+
+1) Timeri restart? - timer vigane ja vahepeal jääb peale mängulõppu jooksma
+
+2) Ruutude peitmine - mängus esineb bug, kus on võimalik lahtiolevaid ruudukesi uuesti ära peita
+
 
 Tehtud:
 
-Timeri restart? - 27.03.18 Karl
+1) uue mängu algus pooleli oleva mängu ajal - 27.03.18 Karl
 
-uue mängu algus pooleli oleva mängu ajal - 27.03.18 Karl
-
-erinevad moded mängus - vajab täiendusi 27.03.18 Karl
+2) erinevad moded mängus - vajab täiendusi 27.03.18 Karl
 
 
 
