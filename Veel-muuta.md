@@ -8,6 +8,8 @@ Tegemata:
 
 4) Kaks eri listi highscore'de jaoks 
 
+5) Unit testing backend koodi jaoks - Kairi
+
 
 Buggid:
 
