@@ -4,16 +4,16 @@ Tegemata:
 
 2) Koostada pildid teiste modede jaoks - Artur
 
-3) Ühendada edetabel andmebaasiga
+3) Ühendada edetabel andmebaasiga, et saaks skoorid andmebaasi salvestada
 
 4) Kaks eri listi highscore'de jaoks 
 
-5) Unit testing backend koodi jaoks - Kairi
+5) Unit testing backend koodile - Kairi
 
 
 Buggid:
 
-1) Timeri restart? - timer vigane, jääb peale mängu lõppemist edasi jooksma
+1) Timer - timer vigane, jääb peale mängu lõppemist edasi jooksma
 
 2) Ruutude peitmine - mängus esineb bug, kus on võimalik lahtiolevaid ruudukesi uuesti ära katta/peita
 
