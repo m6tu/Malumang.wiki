@@ -12,6 +12,8 @@ Tegemata:
 
 7) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
 
+8) teha selline developer mode, et mäng koosneb ainult 1-st paarist või siis mäng laheneb ise kohe ära. 
+
  
 
 Buggid:
