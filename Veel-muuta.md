@@ -4,15 +4,11 @@ Tegemata:
 
 2) Koostada pildid teiste modede jaoks - Artur
 
-4) Kaks eri listi highscore'de jaoks - ???
-
 5) Unit testing backend koodile - Kairi
 
-6) Kaks eri listi highscore'de jaoks - ???
+6) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
 
-7) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
-
-8) teha selline developer mode, et mäng koosneb ainult 1-st paarist või siis mäng laheneb ise kohe ära. 
+7) teha selline developer mode, et mäng koosneb ainult 1-st paarist või siis mäng laheneb ise kohe ära. 
 
  
 
@@ -34,3 +30,5 @@ Tehtud:
 5) Timer korras - 6.04 Kairi
 
 6) Andmebaasiga MariaDB ühendus olemas - 6.04 Kairi
+
+7) Kaks eri listi highscore'de jaoks - 08.04 Kairi
