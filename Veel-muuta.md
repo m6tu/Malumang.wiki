@@ -1,17 +1,19 @@
 Tegemata:
 
-1) Vaja teiste mängumodede jaoks erinev pilt pildiga paari panna - Easy mode tehtud 03.04.18 Karl
+1) Unit testing backend koodile - Kairi
 
-2) Koostada pildid teiste modede jaoks - Artur
+2) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
 
-5) Unit testing backend koodile - Kairi
+3) Teha selline developer mode, et mäng koosneb ainult 1-st paarist või siis mäng laheneb ise kohe ära - Pigem ei tee, sest oleks pidanud alguses juba selle peale tulema.
 
-6) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
+4) Teha 4x8 game mode, kus on pildid erinevatest mängu mode'dest koos
 
-7) teha selline developer mode, et mäng koosneb ainult 1-st paarist või siis mäng laheneb ise kohe ära. 
+5) Turvatest 
+
+6) Kuvada mängu alguses hetkeks kõiki pilte
+
 
  
-
 Buggid:
 
 1) Ruutude peitmine - mängus esineb bug, kus on võimalik lahtiolevaid ruudukesi uuesti ära katta/peita
@@ -32,3 +34,7 @@ Tehtud:
 6) Andmebaasiga MariaDB ühendus olemas - 6.04 Kairi
 
 7) Kaks eri listi highscore'de jaoks - 08.04 Kairi
+
+8) Vaja teiste mängumodede jaoks erinev pilt pildiga paari panna - 10.04 Karl
+
+9) Koostada pildid teiste modede jaoks - 10.04 Artur (kahel mängu model veel puudu)
