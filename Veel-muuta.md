@@ -1,14 +1,16 @@
 Tegemata:
 
-1) Unit testing backend koodile - Kairi
+1) Unit testing backend koodile - Artur
 
-2) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
+2) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks. - Kairi  
 
-3) A/B testing
+3) A/B testing - Artur
 
-4) Teha 4x8 game mode, kus on pildid erinevatest mängu mode'dest koos
+4) Teha 4x8 game mode, kus on pildid erinevatest mängu mode'dest koos - Karl
 
-5) Kuvada mängu alguses hetkeks kõiki pilte
+5) Kuvada mängu alguses hetkeks kõiki pilte - Kairi 
+
+6) Optional: Muusika - Karl 
 
 
 
