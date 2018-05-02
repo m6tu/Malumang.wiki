@@ -4,14 +4,13 @@ Tegemata:
 
 2) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks.  
 
-3) Teha selline developer mode, et mäng koosneb ainult 1-st paarist või siis mäng laheneb ise kohe ära - Pigem ei tee, sest oleks pidanud alguses juba selle peale tulema.
+3) A/B testing
 
 4) Teha 4x8 game mode, kus on pildid erinevatest mängu mode'dest koos
 
-
 5) Kuvada mängu alguses hetkeks kõiki pilte
 
-6) Testimine/küsitlus
+
 
 
  
