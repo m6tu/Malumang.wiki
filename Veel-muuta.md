@@ -11,6 +11,8 @@ Tegemata:
 
 5) Kuvada mängu alguses hetkeks kõiki pilte
 
+6) Testimine/küsitlus
+
 
  
 Buggid:
