@@ -8,9 +8,8 @@ Tegemata:
 
 4) Teha 4x8 game mode, kus on pildid erinevatest mängu mode'dest koos
 
-5) Turvatest 
 
-6) Kuvada mängu alguses hetkeks kõiki pilte
+5) Kuvada mängu alguses hetkeks kõiki pilte
 
 
  
@@ -36,5 +35,7 @@ Tehtud:
 7) Kaks eri listi highscore'de jaoks - 08.04 Kairi
 
 8) Vaja teiste mängumodede jaoks erinev pilt pildiga paari panna - 10.04 Karl
+
+9) Turvatest - Artur, Karl
 
 9) Koostada pildid teiste modede jaoks - 10.04 Artur (kahel mängu model veel puudu)
