@@ -9,9 +9,11 @@ Tegemata:
 
 4) Kuvada mängu alguses hetkeks kõiki pilte - Kairi 
 
-5)  Muusika - Karl 
+5) Muusika - Karl 
 
 6) 3. Iteratsiooni aruanne kaitsmiseks!!
+
+7) Mix mode võiks edetabelisse tulemusi mitte lisada, sest muidu tulemused segamini teiste mängu mode'dega
 
 
 
