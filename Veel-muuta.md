@@ -7,11 +7,9 @@ Tegemata:
 
 3) A/B testing - Artur
 
-4) Teha 4x8 game mode, kus on pildid erinevatest mängu mode'dest koos - Karl
-
 5) Kuvada mängu alguses hetkeks kõiki pilte - Kairi 
 
-6) Optional: Muusika - Karl 
+6)  Muusika - Karl 
 
 
 
@@ -43,3 +41,5 @@ Tehtud:
 9) Turvatest - Artur, Karl
 
 9) Koostada pildid teiste modede jaoks - 10.04 Artur (kahel mängu model veel puudu)
+
+10) Teha 6x6 Mix game mode, kus on pildid erinevatest mängu mode'dest koos - Karl
