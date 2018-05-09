@@ -7,9 +7,11 @@ Tegemata:
 
 3) A/B testing - Artur
 
-5) Kuvada mängu alguses hetkeks kõiki pilte - Kairi 
+4) Kuvada mängu alguses hetkeks kõiki pilte - Kairi 
 
-6)  Muusika - Karl 
+5)  Muusika - Karl 
+
+6) 3. Iteratsiooni aruanne kaitsmiseks!!
 
 
 
