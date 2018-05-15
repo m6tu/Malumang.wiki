@@ -2,8 +2,13 @@ Tegemata:
 
 1) Unit testing backend koodile - Artur
 
-2) Teha highscore tabel ilusaks. Panna ette number $index (1., 2., 3. koht jne). Teha css-iga ilusaks. - Kairi  
-ÕIgesse järjekirda. MOde pole vaja. Type sõnadega. . Numbrid ette. 
+2) Highscore tabel ilusaks: 
+Panna ette number $index (1., 2., 3. koht jne). 
+Teha css-iga ilusaks. - Kairi  
+Mode pole vaja. 
+Numbrid ette. 
+Type sõnadega
+Õigesse järjekorda.
 
 3) A/B testing - Artur
 
